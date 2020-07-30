@@ -7,13 +7,13 @@ Another way of running the application would be to install Homestead with Vagran
 - Make sure you have composer installed. If not, you can download it https://getcomposer.org/download/ (this is to install the dependencies and maintain the versions of the tools needed)
 - Pull Laravel/php project from git provider. e.i. Change the current working directory to the location where you want the cloned directory to be made. and pass the command ```$ git clone https://github.com/immaroot/COMP353_final.git ```
 - Once done, there is a file needed called ```.env``` in the root directory that will keep all the environment variables necessary to run the application. Now this is not given purposefully since it contains the credentials for the database among other things and is included in the ```.gitignore``` file. All that is needed is to copy the file named ```.env.example``` to ```.env``` and set the needed variables. e.i. ```$ cp .env.example .env```
-- We need to change the following variables to your own 
+- We need to change the following variables to your own e.i.
 ```DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=laravel
-DB_USERNAME=root
-DB_PASSWORD=
+DB_DATABASE=comp353db
+DB_USERNAME=db_user_name
+DB_PASSWORD=secret_pass
 ``` 
 In the root directory of the application: 
 - run ```$ composer install``` or ```$ php composer.phar install``` to install the needed dependencies.
