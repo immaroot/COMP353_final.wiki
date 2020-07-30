@@ -1,0 +1,57 @@
+- Admin
+    - ID
+    - name
+    - email
+    - password
+- JobSeeker
+    - ID
+    - name
+    - email
+    - password
+- Employer
+    - ID
+    - name
+    - email
+    - password
+    - company_id
+- CompanyAccount
+    - ID
+    - name
+    - phone
+    - email
+    - website
+    - level
+    - created_at
+- JobSeekerAccount
+    - ID
+    - user_id
+    - level
+    - created_at
+- JobPost
+    - ID
+    - company_id
+    - employer_id
+    - position
+    - description
+    - category_id
+- JobCategory
+    - ID
+    - category
+- Payments
+    - ID
+    - account_id
+    - payment_method
+    - card_number
+    - transaction_number
+    - amount
+    - date
+- PaymentMethod
+    - ID
+    - account_id
+    - type
+    - card_number
+- JobApplication
+    - ID
+    - user_id
+    - job_post_id
+    - status
