@@ -21,4 +21,10 @@ In the root directory of the application:
 - run ```$ php artisan migrate``` to make the new tables needed to run.
 - run ```$ npm install``` to install js and sass dependencies.
 - run ```$ npm run dev``` to compile js and sass.
-- run ```$ php artisan serve``` to serve the application to ```localhost:8000```
+- run ```$ php artisan serve``` to serve the application to ```localhost:8000``` (this step might not be needed when using [Homestead](https://laravel.com/docs/7.x/homestead)).
+
+### If any problem arises it might be because of these
+- If you do a ```git pull``` it might break things. Try these:
+  - run ```$ php artisan migrate:fresh``` the tables structures might have changed.
+  - run ```$ npm install``` if css or js is broken.
+  - run ```$ npm run dev```
